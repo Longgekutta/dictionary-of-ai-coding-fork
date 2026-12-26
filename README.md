@@ -1478,3 +1478,9 @@ _Usage:_
 
 "The billing service is a dark factory. The agents merge all changes that pass CI. Nobody read that change."
 
+---
+
+> **FORK NOTICE（这不是我们的原创仓库）**
+> 本仓库是 `mattpocock/dictionary-of-ai-coding` 的只读镜像 fork，仅用于学习与追踪上游。
+> 上游作者与 License 以原仓库为准：<https://github.com/mattpocock/dictionary-of-ai-coding>
+> 仓库名末尾的 `-fork` 标记即为来源提示；如需采用请以原仓库为准。
